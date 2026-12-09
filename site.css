@@ -124,7 +124,7 @@ figcaption { margin-top: .8rem; color: #445046; font-size: .86rem; font-weight: 
 .plan-options strong { color: var(--ink); }
 .comparison { grid-area: comparison; overflow: hidden; border: 1px solid #c9d3c7; border-radius: 1.12rem; background: #fff; }
 .comparison table { width: 100%; border-collapse: collapse; table-layout: fixed; font-size: clamp(.9rem, 1.25vw, 1rem); line-height: 1.4; }
-.comparison th, .comparison td { padding: .83rem clamp(.5rem, 1.35vw, 1.15rem); text-align: left; }
+.comparison th, .comparison td { padding: .83rem clamp(.5rem, 1.35vw, 1.15rem); text-align: left; overflow-wrap: anywhere; }
 .comparison th:first-child { width: 48%; }
 .comparison thead { background: #252b27; color: #fff; }
 .comparison thead th:last-child { background: #344a37; color: #ddf5d6; }
@@ -211,6 +211,7 @@ body:has(.viewer[open]) { overflow: hidden; }
   .top-nav a { font-size: .88rem; }
   .device-tabs button { padding-inline: .77rem; }
   .hero-description { font-size: 1rem; }
+  .comparison th:first-child { width: 44%; }
 }
 
 @media (prefers-reduced-motion: no-preference) {
