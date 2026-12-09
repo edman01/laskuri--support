@@ -1,0 +1,31 @@
+name: Countix marketing page layout check
+on:
+  push:
+    branches:
+      - qa/countix-page-layout-c55ce3d
+permissions:
+  contents: read
+jobs:
+  page:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Install browser test driver
+        run: npm install --prefix "$RUNNER_TEMP/countix-test" --no-audit --no-fund --no-save playwright-core@1.56.1
+      - name: Check the published page at phone, tablet and desktop sizes
+        env:
+          SITE: https://edman01.github.io/laskuri--support/
+        run: |
+          export NODE_PATH="$RUNNER_TEMP/countix-test/node_modules"
+          export BROWSER_PATH="$(command -v google-chrome)"
+          node .github/check-countix.cjs
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: countix-page-previews
+          path: page-previews/
+          retention-days: 3
+          if-no-files-found: ignore
