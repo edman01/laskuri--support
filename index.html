@@ -3,191 +3,25 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#ffffff">
   <title>Countix – Tally counter for iPhone, iPad and Apple Watch</title>
-  <meta name="description" content="Count visitors, laps or rows with a tap. Try the Countix tally counter and see it on iPhone, iPad and Apple Watch.">
-  <link rel="canonical" href="https://edman01.github.io/laskuri--support/">
-  <meta property="og:type" content="website">
-  <meta property="og:site_name" content="Countix">
+  <link rel="canonical" href="https://edman01.github.io/countix/">
+  <meta property="og:url" content="https://edman01.github.io/countix/">
   <meta property="og:title" content="Countix – One tap. One more.">
-  <meta property="og:description" content="Count visitors, laps or rows with a tap. Save each tally by name on iPhone, iPad and Apple Watch.">
-  <meta property="og:url" content="https://edman01.github.io/laskuri--support/">
-  <meta property="og:image" content="https://edman01.github.io/laskuri--support/assets/countix-visitors.jpg">
-  <meta property="og:image:width" content="1200">
-  <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="Countix on iPhone showing 42 visitors.">
-  <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:image:alt" content="Countix on iPhone showing 42 visitors.">
+  <meta property="og:image" content="https://edman01.github.io/countix/assets/countix-preview.jpg">
   <meta name="apple-itunes-app" content="app-id=6760009819">
-  <link rel="icon" type="image/png" href="./assets/countix-icon.png">
-  <link rel="apple-touch-icon" href="./assets/countix-icon.png">
-  <link rel="stylesheet" href="./marketing.css?v=2">
-  <script src="./tour.js?v=2" defer></script>
+  <script>
+    const destination = new URL("https://edman01.github.io/countix/");
+    destination.search = location.search;
+    destination.hash = location.hash;
+    location.replace(destination.href);
+  </script>
+  <meta http-equiv="refresh" content="0;url=https://edman01.github.io/countix/">
 </head>
 <body>
-  <a class="skip" href="#main">Skip to content</a>
-  <header>
-    <div class="shell top">
-      <a class="brand" href="./" aria-label="Countix home"><img src="./assets/countix-icon.png" width="40" height="40" alt="">Countix</a>
-      <nav aria-label="Main navigation">
-        <a href="#examples">Examples</a>
-        <a href="#tour">Devices</a>
-        <a href="#plans">Free &amp; Pro</a>
-        <a href="./support.html">Support</a>
-      </nav>
-      <a class="get" href="https://apps.apple.com/app/countix-simple-counter/id6760009819">Get Countix <svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
-    </div>
-  </header>
-
-  <main id="main">
-    <section class="hero" aria-labelledby="headline">
-      <div class="shell hero-inner">
-        <div class="intro">
-          <div class="platforms">
-            <a href="#iphone"><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24"><rect x="5.5" y="2" width="13" height="20" rx="3"/><path d="M10.5 19h3"/></svg>iPhone</a>
-            <a href="#ipad"><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24"><rect x="3.5" y="2" width="17" height="20" rx="2.5"/><path d="M10.5 19h3"/></svg>iPad</a>
-            <a href="#watch"><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24"><rect x="5" y="5" width="14" height="14" rx="4"/><path d="m7 5 .8-3.5h8.4L17 5m0 14-.8 3.5H7.8L7 19M20 10v2"/></svg>Apple Watch</a>
-          </div>
-          <h1 id="headline">One tap.<br><span>One more.</span></h1>
-          <p>Count guests, track laps or keep your place in a knitting pattern. Countix is a tally counter that lets you save each count by name.</p>
-          <div class="actions">
-            <a class="badge" href="https://apps.apple.com/app/countix-simple-counter/id6760009819">
-              <img src="./assets/app-store.svg" width="168" height="56" alt="Download Countix on the App Store">
-            </a>
-            <a class="link" href="#tour">Explore the app <svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24"><path d="M12 4v16m-7-7 7 7 7-7"/></svg></a>
-          </div>
-        </div>
-        <div class="showcase">
-          <svg class="tally" viewBox="0 0 600 480" fill="none" aria-hidden="true">
-            <path d="M116 71 83 417M246 71l-33 346M376 71l-33 346M506 71l-33 346M38 369 562 119"/>
-          </svg>
-          <a class="screen-link phone" href="./assets/iphone-visitors.webp" aria-label="Enlarge the iPhone counter" data-title="Visitors on iPhone">
-              <img src="./assets/iphone-visitors.webp" width="804" height="1748" fetchpriority="high" alt="The Countix counter in dark mode shows 42 visitors with minus, save and plus buttons.">
-            </a>
-          <div class="watch-body">
-            <a class="screen-link watch" href="./assets/watch-counter.webp" aria-label="Enlarge the Apple Watch counter" data-title="Counting on Apple Watch">
-              <img src="./assets/watch-counter.webp" width="416" height="496" fetchpriority="high" alt="The Apple Watch counter shows four glasses of water with minus, save and plus buttons.">
-            </a>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section class="examples" id="examples" aria-labelledby="examples-heading">
-      <div class="shell samples">
-        <div class="instructions">
-          <h2 id="examples-heading">Sample counts</h2>
-          <p hidden>Tap + or − to change a count.</p>
-        </div>
-        <div class="sample" role="group" aria-label="Visitors">
-          <div class="sample-name"><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.5"/><path d="M2 20v-1a6 6 0 0 1 6-6h2a6 6 0 0 1 6 6v1M16 5a3.5 3.5 0 0 1 0 6.5m2 2a6 6 0 0 1 4 5.5v1"/></svg>Visitors</div>
-          <div class="stepper">
-            <button type="button" data-step="-1" aria-label="Subtract one from Visitors" hidden><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24"><path d="M5 12h14"/></svg></button>
-            <output aria-label="Visitors" aria-live="polite" aria-atomic="true">42</output>
-            <button type="button" data-step="1" aria-label="Add one to Visitors" hidden><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24"><path d="M5 12h14M12 5v14"/></svg></button>
-          </div>
-        </div>
-        <div class="sample" role="group" aria-label="Laps completed">
-          <div class="sample-name"><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24"><circle cx="12" cy="14" r="8"/><path d="M10 2h4m-2 0v4m6.5 2.5L21 6m-9 8 3.2-3.2"/></svg>Laps completed</div>
-          <div class="stepper">
-            <button type="button" data-step="-1" aria-label="Subtract one from Laps completed" hidden><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24"><path d="M5 12h14"/></svg></button>
-            <output aria-label="Laps completed" aria-live="polite" aria-atomic="true">8</output>
-            <button type="button" data-step="1" aria-label="Add one to Laps completed" hidden><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24"><path d="M5 12h14M12 5v14"/></svg></button>
-          </div>
-        </div>
-        <div class="sample" role="group" aria-label="Rows knitted">
-          <div class="sample-name"><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24"><circle cx="10.5" cy="11.5" r="8.5"/><path d="M4 6a17 17 0 0 1 14 9M2 10a14 14 0 0 1 13 9M3 15a9 9 0 0 1 8 5m-1-12 5-4m-1 6 4-3M11 20c4 0 5 1 8 1 2 0 3-1 3-3"/></svg>Rows knitted</div>
-          <div class="stepper">
-            <button type="button" data-step="-1" aria-label="Subtract one from Rows knitted" hidden><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24"><path d="M5 12h14"/></svg></button>
-            <output aria-label="Rows knitted" aria-live="polite" aria-atomic="true">36</output>
-            <button type="button" data-step="1" aria-label="Add one to Rows knitted" hidden><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24"><path d="M5 12h14M12 5v14"/></svg></button>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section class="shell tour" id="tour" aria-labelledby="tour-heading">
-      <h2 id="tour-heading">Countix on your devices</h2>
-      <div class="devices">
-        <article id="iphone">
-          <a class="device-picture screen-link" href="./assets/iphone-open-day.webp" aria-label="Enlarge the Open day folder on iPhone" data-title="Open day on iPhone">
-            <span class="phone">
-              <img src="./assets/iphone-open-day.webp" width="804" height="1748" loading="lazy" alt="The Open day folder shows 42 visitors at the main entrance, 24 on the guided tour, 18 at the information desk and 12 in the workshop.">
-            </span>
-            <svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24"><path d="M14 4h6v6m0-6-6 6m-4 10H4v-6m0 6 6-6"/></svg>
-          </a>
-          <h3>iPhone</h3>
-          <p>Give each activity its own tally. For an open day, group the entrance, guided tour and workshop in one folder.</p>
-        </article>
-        <article id="ipad">
-          <a class="device-picture screen-link" href="./assets/ipad-pdf.webp" aria-label="Enlarge the PDF preview on iPad" data-title="PDF preview on iPad">
-            <span class="tablet">
-              <img src="./assets/ipad-pdf.webp" width="1200" height="1601" loading="lazy" alt="The iPad PDF preview lists four saved counts, including 12 calls made and eight laps completed, with dates and times.">
-            </span>
-            <svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24"><path d="M14 4h6v6m0-6-6 6m-4 10H4v-6m0 6 6-6"/></svg>
-          </a>
-          <h3>iPad</h3>
-          <p>Check your totals, dates and times at a glance. Preview a PDF on the larger screen or export a CSV for your spreadsheet.</p>
-        </article>
-        <article id="watch">
-          <a class="device-picture screen-link" href="./assets/watch-counter.webp" aria-label="Enlarge the Apple Watch counter" data-title="Counting on Apple Watch">
-            <span class="watch-body">
-              <span class="watch">
-                <img src="./assets/watch-counter.webp" width="416" height="496" loading="lazy" alt="The Apple Watch counter shows four glasses of water with minus, save and plus buttons.">
-              </span>
-            </span>
-            <svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24"><path d="M14 4h6v6m0-6-6 6m-4 10H4v-6m0 6 6-6"/></svg>
-          </a>
-          <h3>Apple Watch</h3>
-          <p>Log a glass of water or a lap from your wrist. Save the count on your watch and continue on your paired iPhone.</p>
-          <a class="link screen-link" data-title="Saved counts on Apple Watch" data-alt="Saved counts on Apple Watch show eight completed laps and four glasses of water." href="./assets/watch-saved.webp">See saved counts <svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24"><path d="M14 4h6v6m0-6-6 6m-4 10H4v-6m0 6 6-6"/></svg></a>
-        </article>
-      </div>
-    </section>
-
-    <section class="plans" id="plans" aria-labelledby="plans-heading">
-      <div class="shell comparison">
-        <div>
-          <p class="eyebrow">Coming in Countix 1.0.9</p>
-          <h2 id="plans-heading">Free &amp; Pro</h2>
-          <p>Count as much as you like on iPhone and iPad with Free. Choose Pro for Apple Watch, iCloud sync and file exports.</p>
-          <p>Choose a monthly or annual subscription, or pay once for Lifetime Pro.</p>
-          <a class="link screen-link" data-title="Pro benefits on iPhone" data-alt="The Pro benefits screen lists saved items, iCloud, Apple Watch and PDF and CSV export." href="./assets/iphone-pro.webp">See Pro in the app <svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24"><path d="M14 4h6v6m0-6-6 6m-4 10H4v-6m0 6 6-6"/></svg></a>
-        </div>
-        <table aria-labelledby="plans-heading">
-          <thead>
-            <tr><th scope="col">Feature</th><th scope="col">Free</th><th scope="col">Pro</th></tr>
-          </thead>
-          <tbody>
-            <tr><th scope="row">Counting on iPhone and iPad</th><td>Unlimited</td><td>Unlimited</td></tr>
-            <tr><th scope="row">Saved counts</th><td>Up to 10</td><td>Unlimited</td></tr>
-            <tr><th scope="row">Folders</th><td>Up to 2</td><td>Unlimited</td></tr>
-            <tr><th scope="row">Local backup and restore</th><td><span class="sr-only">Included</span><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24"><path d="m4 12 5 5L20 6"/></svg></td><td><span class="sr-only">Included</span><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24"><path d="m4 12 5 5L20 6"/></svg></td></tr>
-            <tr><th scope="row">Apple Watch and paired iPhone sync</th><td><span class="sr-only">Not included</span><span aria-hidden="true">—</span></td><td><span class="sr-only">Included</span><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24"><path d="m4 12 5 5L20 6"/></svg></td></tr>
-            <tr><th scope="row">iCloud sync and manual backups</th><td><span class="sr-only">Not included</span><span aria-hidden="true">—</span></td><td><span class="sr-only">Included</span><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24"><path d="m4 12 5 5L20 6"/></svg></td></tr>
-            <tr><th scope="row">PDF and CSV export</th><td><span class="sr-only">Not included</span><span aria-hidden="true">—</span></td><td><span class="sr-only">Included</span><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24"><path d="m4 12 5 5L20 6"/></svg></td></tr>
-          </tbody>
-        </table>
-      </div>
-    </section>
+  <main>
+    <a href="https://edman01.github.io/countix/">Countix</a> ·
+    <a href="./support.html">Support</a> ·
+    <a href="./privacy.html">Privacy policy</a>
   </main>
-
-  <footer class="shell" id="support">
-    <a class="brand" href="./" aria-label="Countix home"><img src="./assets/countix-icon.png" width="32" height="32" alt="">Countix</a>
-    <small>© 2026 Eetu Mänttäri</small>
-    <nav aria-label="Footer">
-      <a href="https://apps.apple.com/app/countix-simple-counter/id6760009819">App Store</a>
-      <a href="./support.html">Support</a>
-      <a href="./privacy.html">Privacy policy</a>
-    </nav>
-  </footer>
-
-  <dialog class="viewer" aria-labelledby="viewer-title">
-    <div class="viewer-head">
-      <h2 id="viewer-title">Screenshot</h2>
-      <form method="dialog"><button type="submit" aria-label="Close screenshot" autofocus><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24"><path d="m6 6 12 12M6 18 18 6"/></svg></button></form>
-    </div>
-    <div class="viewer-body"><img id="viewer-image" alt=""></div>
-  </dialog>
 </body>
 </html>
