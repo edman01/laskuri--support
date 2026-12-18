@@ -1,63 +1,42 @@
-const tabList = document.querySelector('.device-tabs');
-const tabs = Array.from(tabList.querySelectorAll('[role="tab"]'));
-const panels = tabs.map(tab => document.getElementById(tab.getAttribute('aria-controls')));
+// Keep independent sample counts in this page only.
+const instructions = document.querySelector('.instructions');
+instructions.querySelector('h2').textContent = 'Try a counter';
+instructions.querySelector('p').hidden = false;
 
-function showDevice(selected) {
-  tabs.forEach((tab, index) => {
-    const active = tab === selected;
-    tab.setAttribute('aria-selected', String(active));
-    tab.tabIndex = active ? 0 : -1;
-    panels[index].hidden = !active;
-  });
+for (const sample of document.querySelectorAll('.sample')) {
+  const output = sample.querySelector('output');
+  const buttons = sample.querySelectorAll('button[data-step]');
+  const limit = 999999999;
+  let value = Number(output.value);
+  for (const button of buttons) {
+    button.hidden = false;
+    button.addEventListener('click', () => {
+      value = Math.min(limit, Math.max(-limit, value + Number(button.dataset.step)));
+      output.value = String(value);
+      output.style.fontSize = output.value.length > 3 ? '1rem' : '';
+      for (const control of buttons) {
+        control.disabled = value === limit * Number(control.dataset.step);
+      }
+    });
+  }
 }
 
-panels.forEach((panel, index) => {
-  panel.setAttribute('role', 'tabpanel');
-  panel.setAttribute('aria-labelledby', tabs[index].id);
-  panel.tabIndex = 0;
-});
-
-function tabForHash() {
-  return tabs.find(tab => '#' + tab.getAttribute('aria-controls') === window.location.hash);
-}
-
-showDevice(tabForHash() || tabs[0]);
-tabList.hidden = false;
-tabs.forEach((tab, index) => {
-  tab.addEventListener('click', () => showDevice(tab));
-  tab.addEventListener('keydown', event => {
-    let next;
-    switch (event.key) {
-      case 'ArrowRight': next = (index + 1) % tabs.length; break;
-      case 'ArrowLeft': next = (index - 1 + tabs.length) % tabs.length; break;
-      case 'Home': next = 0; break;
-      case 'End': next = tabs.length - 1; break;
-      default: return;
-    }
-    event.preventDefault();
-    showDevice(tabs[next]);
-    tabs[next].focus();
-  });
-});
-window.addEventListener('hashchange', () => {
-  const tab = tabForHash();
-  if (tab) showDevice(tab);
-});
-
+// Each link still opens the full screenshot when a dialog is unavailable.
 const viewer = document.querySelector('.viewer');
 if (typeof viewer.showModal === 'function') {
   const image = document.getElementById('viewer-image');
   const title = document.getElementById('viewer-title');
-  document.querySelectorAll('.screen-link').forEach(link => {
+  for (const link of document.querySelectorAll('.screen-link')) {
+    link.setAttribute('aria-haspopup', 'dialog');
     link.addEventListener('click', event => {
       if (event.ctrlKey || event.metaKey || event.altKey || event.shiftKey || event.button !== 0) return;
       event.preventDefault();
       image.src = link.href;
-      image.alt = link.querySelector('img').alt;
-      title.textContent = link.closest('figure').querySelector('figcaption').textContent;
+      image.alt = link.dataset.alt || link.querySelector('img').alt;
+      title.textContent = link.dataset.title;
       viewer.showModal();
     });
-  });
+  }
   viewer.addEventListener('click', event => {
     if (event.target !== viewer) return;
     const rect = viewer.getBoundingClientRect();
