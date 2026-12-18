@@ -3,81 +3,92 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#141616">
+  <meta name="color-scheme" content="light dark">
   <title>Countix support</title>
-  <meta name="description" content="Contact Countix support and find help with saved counts, exports, Apple Watch, iCloud sync and backups.">
+  <meta name="description" content="Find help with saved counts, Pro purchases and moving your data between devices.">
   <link rel="canonical" href="https://edman01.github.io/laskuri--support/support.html">
-  <link rel="icon" type="image/png" href="./assets/countix-icon.png">
-  <link rel="stylesheet" href="./site.css">
+  <link rel="alternate" hreflang="en" href="https://edman01.github.io/laskuri--support/support.html">
+  <link rel="alternate" hreflang="fi" href="https://edman01.github.io/laskuri--support/fi/support.html">
+  <link rel="alternate" hreflang="x-default" href="https://edman01.github.io/laskuri--support/support.html">
+  <link rel="icon" type="image/png" href="https://edman01.github.io/laskuri--support/assets/countix-icon.png">
+  <link rel="stylesheet" href="./help.css">
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
-  <header class="masthead">
-    <div class="shell masthead-inner">
-      <a class="brand" href="./" aria-label="Countix home"><img src="./assets/countix-icon.png" width="38" height="38" alt="">Countix</a>
-      <nav class="top-nav" aria-label="Main navigation">
-        <a href="./#tour">App tour</a>
-        <a aria-current="page" href="./support.html">Support</a>
-        <a class="nav-cta" href="https://apps.apple.com/app/countix-simple-counter/id6760009819">Get Countix</a>
+  <header>
+    <div class="bar">
+      <a class="brand" href="https://edman01.github.io/laskuri--support/" aria-label="Countix home"><img src="https://edman01.github.io/laskuri--support/assets/countix-icon.png" width="38" height="38" alt="">Countix</a>
+      <nav aria-label="Main menu">
+        <a href="support.html" aria-current="page">Support</a>
+        <a href="privacy.html">Privacy</a>
+        <a class="switch" lang="fi" hreflang="fi" href="./fi/support.html">Suomi</a>
       </nav>
     </div>
   </header>
-
-  <main class="document" id="main">
-    <div class="document-head">
-      <h1>Countix support</h1>
-      <p class="intro">For help with Countix, feature requests or bug reports, email the developer.</p>
-      <a class="contact" href="mailto:edman.build@gmail.com">edman.build@gmail.com</a>
-    </div>
-    <h2>Supported devices and plans</h2>
-    <p>Countix supports iPhone, iPad and Apple Watch. In the upcoming 1.0.9 update, both Free and Pro include counting on iPhone and iPad and local backups. Pro adds the Apple Watch app, paired iPhone sync, iCloud sync and backups, and PDF and CSV export.</p>
-    <p><a href="./#plans">Compare Free and Pro features</a> for saved count and folder limits and Pro purchase options.</p>
-    <h2>Features</h2>
-    <ul>
-        <li>Start a new count quickly</li>
-        <li>Name a count</li>
-        <li>Continue an active or saved count</li>
-        <li>Save counts for later</li>
-        <li>View, edit, reorder, and delete saved counts</li>
-        <li>Export saved counts as PDF or CSV</li>
-        <li>Share exported files</li>
-        <li>Choose the app language</li>
-        <li>Choose the app date format, including system default and common international formats</li>
-        <li>Enable optional iCloud Sync for saved counts, active count state, deletion history, and selected settings between iPhone and iPad</li>
-        <li>Create a manual iCloud backup and see when the latest backup was made</li>
-        <li>Restore counts and selected settings from an iCloud backup</li>
-        <li>Choose app appearance: system, light, or dark</li>
-        <li>Enable or disable sounds and haptics</li>
-        <li>Use Countix on iPhone, iPad, and Apple Watch</li>
-        <li>Sync active count state, saved counts, language, date format, sound, and haptic settings between iPhone and Apple Watch</li>
-    </ul>
-
-    <h2>Languages</h2>
-    <p>Countix supports English, Finnish, German, Spanish, French, Italian, Dutch, Portuguese (Brazil), Swedish, Japanese, Korean, and Simplified Chinese. If the device language is not supported, Countix uses English.</p>
-
-    <h2>Date Formats</h2>
-    <p>Saved counts and exports can use the system date format or a selected format such as 31.12.2026, 31/12/2026, 12/31/2026, 2026/12/31, or 2026-12-31.</p>
-
-    <h2>Exports</h2>
-    <p>PDF and CSV exports use the selected app language and date format. CSV exports preserve saved count names and values in a spreadsheet-friendly format.</p>
-
-    <h2>iCloud Sync and Backup</h2>
-    <p>iCloud Sync is optional. When enabled, Countix can sync saved counts, deletion history, the active count state, and selected app settings between iPhone and iPad through Apple’s iCloud key-value storage.</p>
-    <p>Countix also supports manual iCloud backups. The backup stores the current Countix data and selected settings in the user’s own iCloud account. The Sync &amp; Backup settings screen shows when the latest backup was created, and the user can restore from that backup when needed.</p>
-
-    <h2>Appearance</h2>
-    <p>The appearance setting changes only Countix. It does not change the system appearance of the iPhone, iPad, or Apple Watch.</p>
-
-    <h2>Apple Watch</h2>
-    <p>The Apple Watch app can start, continue, save, edit, and delete counts. Selected settings and saved count data sync with the paired iPhone when available.</p>
-    <h2>Privacy</h2>
-    <p>Read the <a href="./privacy.html">Countix privacy policy</a> for details about storage, sync and backups.</p>
+  <main id="main">
+    <p class="eyebrow">Countix 1.0.9 · Updated Dec 18, 2026</p>
+    <h1>Countix support</h1>
+    <p class="intro">Find help with saved counts, Pro purchases and moving your data between devices.</p>
+    <details id="free-pro">
+      <summary>What do Free and Pro include?</summary>
+      <p><strong>Free</strong> includes unlimited counting on iPhone and iPad, up to 10 saved counts and two folders, plus local backup and restore. A backup must fit both limits to be restored in Free.</p>
+      <p><strong>Pro</strong> includes unlimited saved counts and folders, Apple Watch, PDF and CSV export, iCloud sync and manual iCloud backup and restore.</p>
+    </details>
+    <details id="purchases">
+      <summary>Why is Pro missing on another device?</summary>
+      <p>Open <strong>Settings → Countix Pro → Restore Purchases</strong>. Use the same Apple Account you used to get Countix or buy Pro in the App Store. Restoring checks your entitlement. You don’t need to buy Pro again. Restoring a data backup cannot activate Pro.</p>
+      <p>If you first downloaded Countix from the App Store before Pro launched, you get permanent <strong>Founding Pro</strong> access at no charge once your original download is verified. The restore button may be hidden when this access is active. Cancel any existing paid subscription separately.</p>
+      <p>If prices are missing, check your connection and try again later. You can keep using Free. <a href="https://support.apple.com/en-us/108096">Apple’s guide to restoring purchases</a></p>
+    </details>
+    <details id="sync">
+      <summary>How do I sync my iPhone and iPad?</summary>
+      <p>Check that Pro is active on both devices and that they use the same iCloud account. On each device, open <strong>Settings → Sync &amp; Backup</strong> and turn on <strong>Sync Between Devices</strong>.</p>
+      <p>Connect both devices to the internet and open Countix on each. <a href="https://developer.apple.com/documentation/foundation/nsubiquitouskeyvaluestore/synchronize%28%29">iCloud delivery can take time</a>. Counts, folders and selected settings update automatically while sync is enabled. Turning it off on a device keeps that device’s local data.</p>
+    </details>
+    <details id="backup">
+      <summary>Did my backup reach iCloud?</summary>
+      <p><strong>Create iCloud Backup</strong> saves a separate copy of your current data. Each new backup replaces the previous one. Live sync can stay off.</p>
+      <p><strong>Last backup request</strong> shows when this device requested a transfer. iCloud handles delivery in the background. Open the same settings page on another device using the same iCloud account and compare the time. The receiving device shows the time once Countix can read the backup. You can check without restoring.</p>
+      <p>In earlier versions, the message saying the upload could not be confirmed does not by itself indicate failure. If an error appears, export a local copy first. Check your iCloud connection and available space. Use a local copy if your data exceeds the app’s transfer limit.</p>
+    </details>
+    <details id="restore">
+      <summary>How do I back up locally or restore data?</summary>
+      <p>Open <strong>Settings → Sync &amp; Backup → Export Local Backup</strong> and save the .countixbackup file somewhere safe. The file contains counts and settings. Countix does not add its own encryption to the file.</p>
+      <p>First save a separate copy of your current data. Choose to restore from a local file or, with Pro, from iCloud. <strong>Restoring replaces current counts, folders, the active count and included settings.</strong> Changes may reach other synced devices and your paired watch.</p>
+      <p>Synced iCloud data and the manual backup have separate delete buttons. You can troubleshoot connection problems without deleting either.</p>
+    </details>
+    <details id="watch">
+      <summary>How do I use Apple Watch?</summary>
+      <p>Open Countix on the paired iPhone and check your Pro access. Then open the app on your watch. You can start, continue, save, organize, edit and delete counts on your wrist.</p>
+      <p>If verification stalls, keep both devices nearby and unlocked, then try again. When offline, the watch can use the last valid verification. Subscription expiration still applies offline.</p>
+    </details>
+    <details id="export">
+      <summary>How do I edit or export counts?</summary>
+      <p>Open your saved counts, go to the folder and swipe left on a count. Choose <strong>Edit</strong> to change its name, folder, value, date or time. With Pro, use the share button to export saved counts as PDF or CSV. Use a backup file to restore data.</p>
+      <p>Settings let you adjust language, appearance, date and time formats, sound and supported haptic feedback. Find the available languages under <strong>Settings → Language</strong>. English is the fallback for unsupported system languages.</p>
+    </details>
+    <details id="terms">
+      <summary>What are the purchase terms?</summary>
+      <p>Choose a monthly or annual subscription, or a one-time Lifetime Pro purchase. The App Store shows the price for your region and any available trial before you confirm. If a seven-day free trial is shown for the annual plan, the displayed annual price applies after the trial unless you cancel in time.</p>
+      <p>Monthly and annual subscriptions renew automatically. <a href="https://apps.apple.com/account/subscriptions">Manage subscriptions</a> or <a href="https://support.apple.com/en-us/118428">read Apple’s cancellation instructions</a>. Cancel a free trial at least 24 hours before it ends to avoid a charge. A one-time purchase does not renew.</p>
+      <p>Open <strong>Terms of Use</strong> in Countix Pro for the purchase terms. See also <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Apple’s standard license agreement</a> and the <a href="privacy.html">Countix privacy policy</a>.</p>
+    </details>
+    <aside id="support">
+      <h2>Need help?</h2>
+      <p>Include your device model, Countix version and the step where the problem occurs. Leave out passwords, payment details and private counts.</p>
+      <a href="mailto:edman.build@gmail.com">edman.build@gmail.com</a>
+    </aside>
   </main>
-
-  <footer class="footer" id="support">
-    <div class="shell footer-inner">
-      <div class="signature"><a class="brand" href="./" aria-label="Countix home"><img src="./assets/countix-icon.png" width="30" height="30" alt="">Countix</a><small>© 2026 Eetu Mänttäri</small></div>
-      <nav aria-label="Footer"><a href="https://apps.apple.com/app/countix-simple-counter/id6760009819">App Store</a><a href="./support.html">Support</a><a href="./privacy.html">Privacy policy</a></nav>
+  <footer>
+    <div class="bar">
+      <small>© 2026 Eetu Mänttäri</small>
+      <nav aria-label="Footer">
+        <a href="https://edman01.github.io/laskuri--support/#tour">Tour</a>
+        <a href="https://edman01.github.io/laskuri--support/#plans">Plans</a>
+        <a href="https://apps.apple.com/app/countix-simple-counter/id6760009819">App Store</a>
+        <a href="support.html" aria-current="page">Support</a>
+        <a href="privacy.html">Privacy</a>
+      </nav>
     </div>
   </footer>
 </body>

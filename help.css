@@ -1,0 +1,70 @@
+:root {
+  color-scheme: light dark;
+  --bg: #ffffff;
+  --ink: #10152a;
+  --muted: #4a546d;
+  --rule: #dce1f0;
+  --link: #2d50da;
+  --tint: #f4f6fd;
+  font: 100%/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif;
+  -webkit-text-size-adjust: 100%;
+}
+@media (prefers-color-scheme: dark) {
+  :root { --ink: #f1f3fc; --muted: #bcc5de; --bg: #10131e; --rule: #33394c; --link: #acbfff; --tint: #1b2236; }
+}
+* { box-sizing: border-box; }
+body { margin: 0; color: var(--ink); background: var(--bg); overflow-wrap: anywhere; }
+a { color: var(--link); text-underline-offset: .2em; text-decoration-thickness: .075em; }
+a:hover { text-decoration-thickness: .13em; }
+:focus-visible { outline: 3px solid var(--link); outline-offset: 4px; border-radius: .12em; }
+.skip { position: absolute; top: .7rem; left: 1rem; padding: .5rem; transform: translateY(-180%); background: var(--bg); }
+.skip:focus { transform: none; }
+header, footer { background: var(--bg); color: var(--ink); }
+header { border-bottom: 1px solid var(--rule); }
+footer { border-top: 1px solid var(--rule); }
+.bar, nav, .brand { display: flex; align-items: center; gap: .55rem 1.4rem; flex-wrap: wrap; }
+.bar { justify-content: space-between; width: min(72rem, 89%); margin: auto; padding: .9rem 0; }
+.bar a { display: inline-flex; align-items: center; min-height: 2.75rem; color: inherit; text-decoration: none; font-weight: 560; }
+.bar a:hover, .bar a[aria-current] { color: var(--link); }
+.bar .brand { font-size: 1.625rem; letter-spacing: -.028em; font-weight: 750; gap: .6rem; }
+.brand img { border-radius: 23%; }
+.switch { gap: .45em; color: var(--link) !important; }
+.switch::before { content: ""; height: 1em; border-left: 1px solid var(--rule); padding-left: .55rem; }
+main { width: min(44rem, 89%); margin: clamp(2.2rem, 6vw, 5rem) auto; }
+h1, h2, p { margin: 0; }
+h1, h2 { text-wrap: balance; }
+h1 { font-size: clamp(2rem, 5.2vw, 3.75rem); line-height: 1.08; letter-spacing: -.047em; }
+.eyebrow { color: var(--link); font-size: .9rem; font-weight: 620; margin-bottom: .95rem; }
+.intro { margin: 1.1rem 0 2.2rem; font-size: clamp(1.09rem, 2.2vw, 1.32rem); line-height: 1.48; color: var(--muted); text-wrap: pretty; }
+h2 { font-size: 1.37rem; line-height: 1.3; letter-spacing: -.025em; }
+section, details { border-top: 1px solid var(--rule); scroll-margin-top: 1.2rem; }
+section { padding: 1.75rem 0 2rem; }
+summary { display: flex; justify-content: space-between; align-items: center; gap: 1rem; list-style: none; cursor: pointer; padding: 1.18rem 0; font-size: 1.115rem; line-height: 1.38; letter-spacing: -.016em; font-weight: 640; }
+summary::-webkit-details-marker { display: none; }
+summary::after { content: ""; flex: none; width: .56rem; height: .56rem; border: solid var(--link); border-width: 0 2px 2px 0; transform: translateY(-.1rem) rotate(45deg); margin: 0 .45rem; }
+details[open] summary::after { transform: translateY(.15rem) rotate(225deg); }
+summary:hover, details[open] summary { color: var(--link); }
+details[open] { padding-bottom: 1.5rem; }
+section p, details p, aside p { font-size: 1.045rem; }
+p + p, h2 + p { margin-top: .9rem; }
+aside { padding: clamp(1.15rem, 4vw, 2rem); background: var(--tint); border-radius: 1.25rem; margin-top: 1.7rem; }
+aside p { color: var(--muted); }
+aside a { display: inline-block; font-weight: 650; margin-top: .6rem; padding: .45rem 0; }
+footer .bar { padding: 1.5rem 0; font-size: .94rem; }
+footer small { font-size: .9rem; color: var(--muted); }
+@media (max-width: 38rem) {
+  .bar, nav { column-gap: .95rem; font-size: .95rem; }
+  .bar { padding: .55rem 0; }
+  .bar .brand { font-size: 1.2rem; gap: .42rem; }
+  .brand img { width: 2rem; height: 2rem; }
+  header [aria-current] { display: none; }
+  .switch::before { padding: 0; margin-right: .18rem; }
+  summary { font-size: 1.05rem; }
+  h2 { font-size: 1.24rem; }
+}
+@media (max-width: 22rem) {
+  .bar, nav { column-gap: .62rem; font-size: .9rem; }
+  .switch::before { display: none; }
+  .bar .brand { font-size: 1.1rem; }
+  .brand img { width: 1.75rem; height: 1.75rem; }
+}

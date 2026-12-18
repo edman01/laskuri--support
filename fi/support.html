@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="fi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <title>Countixin tuki</title>
+  <meta name="description" content="Ohjeet laskentojen tallentamiseen, Pro-ostoksiin ja tietojen siirtämiseen laitteesta toiseen.">
+  <link rel="canonical" href="https://edman01.github.io/laskuri--support/fi/support.html">
+  <link rel="alternate" hreflang="en" href="https://edman01.github.io/laskuri--support/support.html">
+  <link rel="alternate" hreflang="fi" href="https://edman01.github.io/laskuri--support/fi/support.html">
+  <link rel="alternate" hreflang="x-default" href="https://edman01.github.io/laskuri--support/support.html">
+  <link rel="icon" type="image/png" href="https://edman01.github.io/laskuri--support/assets/countix-icon.png">
+  <link rel="stylesheet" href="../help.css">
+</head>
+<body>
+  <a class="skip" href="#main">Siirry sisältöön</a>
+  <header>
+    <div class="bar">
+      <a class="brand" href="https://edman01.github.io/laskuri--support/" aria-label="Countix, etusivu"><img src="https://edman01.github.io/laskuri--support/assets/countix-icon.png" width="38" height="38" alt="">Countix</a>
+      <nav aria-label="Päävalikko">
+        <a href="support.html" aria-current="page">Tuki</a>
+        <a href="privacy.html">Tietosuoja</a>
+        <a class="switch" lang="en" hreflang="en" href="../support.html">English</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    <p class="eyebrow">Countix 1.0.9 · Päivitetty 18.12.2026</p>
+    <h1>Countixin tuki</h1>
+    <p class="intro">Ohjeet laskentojen tallentamiseen, Pro-ostoksiin ja tietojen siirtämiseen laitteesta toiseen.</p>
+    <details id="free-pro">
+      <summary>Mitä Free ja Pro sisältävät?</summary>
+      <p><strong>Free</strong> sisältää rajattoman laskemisen iPhonella ja iPadilla, 10 tallennettua laskentaa, kaksi kansiota sekä paikallisen varmuuskopioinnin ja palautuksen. Palautettavien laskentojen ja kansioiden täytyy mahtua näihin rajoihin.</p>
+      <p><strong>Pro</strong> sisältää rajattomasti tallennettuja laskentoja ja kansioita, Apple Watchin, PDF- ja CSV-viennin sekä iCloud-synkronoinnin ja iCloud-varmuuskopiot.</p>
+    </details>
+    <details id="purchases">
+      <summary>Miksi Pro ei näy toisella laitteella?</summary>
+      <p>Avaa <strong>Asetukset → Countix Pro → Palauta ostokset</strong>. Käytä samaa Apple-tiliä, jolla hankit sovelluksen tai Pron App Storesta. Palautus tarkistaa käyttöoikeuden. Sinun ei tarvitse ostaa Prota uudelleen. Pelkkä varmuuskopion palautus ei aktivoi Prota.</p>
+      <p>Jos hankit Countixin App Storesta jo ennen Pro-päivitystä, saat pysyvän <strong>Founding Pro</strong> ‑oikeuden maksutta, kun alkuperäinen hankinta on vahvistettu. Palautuspainiketta ei välttämättä näytetä, jos oikeus on jo voimassa. Mahdollinen aiempi maksullinen tilaus pitää perua erikseen.</p>
+      <p>Jos hinnat puuttuvat, tarkista verkkoyhteys ja yritä myöhemmin uudelleen. Voit jatkaa Free-versiolla. <a href="https://support.apple.com/fi-fi/108096">Applen ohje ostosten palauttamiseen</a></p>
+    </details>
+    <details id="sync">
+      <summary>Miten synkronoin iPhonen ja iPadin?</summary>
+      <p>Varmista, että Pro on käytössä molemmissa laitteissa ja että molemmat käyttävät samaa iCloud-tiliä. Avaa kummassakin <strong>Asetukset → Synkronointi ja varmuuskopiointi</strong> ja laita <strong>Synkronoi laitteiden välillä</strong> päälle.</p>
+      <p>Kun molemmilla laitteilla on verkkoyhteys, avaa Countix kummassakin. Laskentojen, kansioiden ja valittujen asetusten päivittymisessä voi olla <a href="https://developer.apple.com/documentation/foundation/nsubiquitouskeyvaluestore/synchronize%28%29">iCloudista johtuva viive</a>. Jos kytkin on pois päältä, laite ei yhdistä muutoksia automaattisesti. Paikalliset tiedot säilyvät.</p>
+    </details>
+    <details id="backup">
+      <summary>Menikö varmuuskopio iCloudiin?</summary>
+      <p><strong>Tee iCloud-varmuuskopio</strong> tallentaa senhetkisen tilanteen erilliseen kopioon. Uusi kopio korvaa edellisen. Jatkuvaa synkronointia ei tarvitse kytkeä päälle.</p>
+      <p><strong>Viimeisin varmuuskopiopyyntö</strong> kertoo, milloin tämä laite pyysi siirtoa. iCloud hoitaa siirron taustalla. Avaa sama asetussivu toisella samaa iCloud-tiliä käyttävällä laitteella ja vertaa kellonaikaa. Vastaanotetun kopion aika näkyy, kun Countix on pystynyt lukemaan kopion. Tarkistaminen ei vaadi palauttamista.</p>
+      <p>Vanhan version teksti ”Siirtoa iCloudiin ei voida vahvistaa” ei yksin tarkoita, että siirto epäonnistui. Jos saat virheilmoituksen, vie ensin paikallinen kopio. Tarkista sitten iCloud-yhteys ja vapaa tila. Jos tiedot ylittävät sovelluksen siirtorajan, käytä paikallista kopiota.</p>
+    </details>
+    <details id="restore">
+      <summary>Miten teen paikallisen kopion tai palautan tiedot?</summary>
+      <p>Avaa <strong>Asetukset → Synkronointi ja varmuuskopiointi → Vie paikallinen varmuuskopio</strong> ja tallenna .countixbackup-tiedosto turvalliseen paikkaan. Paikallinen kopio sisältää laskentoja ja asetuksia. Countix ei salaa tiedostoa erikseen.</p>
+      <p>Tee ensin kopio nykyisistä tiedoista. Valitse sitten palautus paikallisesta tiedostosta tai Prossa iCloudista. <strong>Palautus korvaa nykyiset laskennat, kansiot, keskeneräisen laskennan ja mukana olevat asetukset.</strong> Muutokset voivat siirtyä muihin synkronoituihin laitteisiin ja kelloon.</p>
+      <p>Synkronoitujen iCloud-tietojen ja erillisen varmuuskopion poistamiseen on omat painikkeensa. Kumpaakaan ei tarvita yhteysongelman ratkaisemiseen.</p>
+    </details>
+    <details id="watch">
+      <summary>Miten käytän Apple Watchia?</summary>
+      <p>Avaa Countix pariksi liitetyssä iPhonessa ja varmista Pro-oikeus. Avaa sitten sovellus kellossa. Voit aloittaa ja jatkaa laskentaa sekä tallentaa, järjestää, muokata ja poistaa laskentoja suoraan ranteesta.</p>
+      <p>Jos tarkistus jää kesken, pidä laitteet lähellä, avaa molempien lukitus ja yritä uudelleen. Ilman yhteyttä kello voi käyttää viimeksi vahvistettua voimassa olevaa oikeutta. Tilauksen päättymisaika huomioidaan myös ilman verkkoyhteyttä.</p>
+    </details>
+    <details id="export">
+      <summary>Miten muokkaan tai vien laskentoja?</summary>
+      <p>Avaa tallennetut laskennat, siirry kansioon ja pyyhkäise laskentaa vasemmalle. Valitse <strong>Muokkaa</strong> vaihtaaksesi nimeä, kansiota, arvoa, päivää tai aikaa. Prossa voit viedä laskentoja jakopainikkeella PDF- tai CSV-tiedostoon. Käytä tietojen palauttamiseen varmuuskopiotiedostoa.</p>
+      <p>Asetuksissa voit muuttaa kieltä, ulkoasua, päivämäärän ja kellonajan esitystapaa sekä ääniä ja tuettua värinäpalautetta. Näet tuetut kielet kohdasta <strong>Asetukset → Kieli</strong>. Jos järjestelmän kieltä ei tueta, sovellus käyttää englantia.</p>
+    </details>
+    <details id="terms">
+      <summary>Mitä tilauksesta pitää tietää?</summary>
+      <p>Valitse kuukausi- tai vuositilaus tai yhdellä maksulla pysyvä Lifetime Pro. App Store näyttää alueesi hinnan ja mahdollisen kokeilun ennen vahvistamista. Jos vuositilauksen yhteydessä näkyy seitsemän päivän maksuton kokeilu, kokeilun jälkeen veloitetaan näytetty vuosihinta, ellet peru tilausta ajoissa.</p>
+      <p>Kuukausi- ja vuositilaukset uusiutuvat automaattisesti. <a href="https://apps.apple.com/account/subscriptions">Hallitse tilauksia</a> tai <a href="https://support.apple.com/fi-fi/118428">katso Applen peruutusohje</a>. Peru maksuton kokeilu vähintään 24 tuntia ennen sen päättymistä, jos et halua jatkaa maksullisena. Kertamaksu ei uusiudu.</p>
+      <p>Löydät ostoehdot Countix Pro ‑näkymän kohdasta <strong>Käyttöehdot</strong>. Lue myös <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Applen vakiolisenssisopimus</a> ja <a href="privacy.html">Countixin tietosuojakäytäntö</a>.</p>
+    </details>
+    <aside id="support">
+      <h2>Tarvitsetko apua?</h2>
+      <p>Kerro laitemalli, Countixin versio ja missä vaiheessa ongelma ilmenee. Jätä salasanat, maksutiedot ja laskennat pois viestistä.</p>
+      <a href="mailto:edman.build@gmail.com">edman.build@gmail.com</a>
+    </aside>
+  </main>
+  <footer>
+    <div class="bar">
+      <small>© 2026 Eetu Mänttäri</small>
+      <nav aria-label="Alatunniste">
+        <a href="https://edman01.github.io/laskuri--support/#tour">Esittely</a>
+        <a href="https://edman01.github.io/laskuri--support/#plans">Versiot</a>
+        <a href="https://apps.apple.com/app/countix-simple-counter/id6760009819">App Store</a>
+        <a href="support.html" aria-current="page">Tuki</a>
+        <a href="privacy.html">Tietosuoja</a>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>
